@@ -1,0 +1,6 @@
+[
+  {"id": "b1", "name": "Boat owner A", "lat": 24.30, "lon": 52.60, "whatsapp": "+971500000001"},
+  {"id": "b2", "name": "Boat owner B", "lat": 24.35, "lon": 52.70, "whatsapp": "+971500000002"},
+  {"id": "b3", "name": "Boat owner C", "lat": 24.20, "lon": 52.50, "whatsapp": "+971500000003"},
+  {"id": "b4", "name": "Boat owner D", "lat": 24.60, "lon": 53.00, "whatsapp": "+971500000004"}
+]

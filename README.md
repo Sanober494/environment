@@ -1,16 +1,16 @@
-# Rawi (راوي)
+# Sahil Sentinel
 
-Tatweer Hackathon, Edition 2, Track 2: Community (Al Dhafra, 25-27 Dec 2026).
+Tatweer Hackathon, Edition 2, Track 1: Environment (Al Dhafra, 25-27 Dec 2026).
 
-**Every product tells its maker's story by QR. Young local "Rawis" guide visitors and sell. A passport and WhatsApp keep visitors buying after the festival ends.**
+A coastline early-warning net: **Sentinel-1 radar flags possible oil sheens, nearby fishermen confirm by WhatsApp photo, a confidence score decides what reaches the authorities.**
 
-> Status: rough sketch. Passport, ledger and QR payload logic run on sample data. Audio hosting, the WhatsApp bot and the dashboard are stubs marked `TODO`.
+> Status: rough sketch. The pipeline logic runs on synthetic data. Satellite download, WhatsApp sending and the dashboard are stubs marked `TODO`.
 
 ## Flow
 ```
-Visitor scans QR on product / at stop -> story plays -> stamp added
-   -> 5 stamps -> Season Box unlocked -> WhatsApp opt-in
-   -> reorder from maker -> ledger splits 85 / 10 / 5
+Sentinel-1 pass -> detect_slicks -> candidates
+   -> dispatch (3 nearest boat owners, WhatsApp) -> photo reply
+   -> score (radar + wind + photo) -> High? -> report.md to authorities
 ```
 
 ## Run the sketch
@@ -25,13 +25,12 @@ No dependencies beyond Python 3.9+.
 | `PLAN.md` | the 2000-character plan |
 | `docs/business-model-canvas.md` | Business Model Canvas |
 | `docs/for-uae-business-leaders.md` | partner and sponsor pitch |
-| `docs/hackathon-evidence.md` | who gains, what they gain, proof plan |
-| `docs/whatsapp-flow.md` | conversation design |
-| `src/` | passport, ledger, QR sketches |
-| `data/` | sample producers and stops |
+| `docs/hackathon-evidence.md` | how this answers "what, threat, evidence" + test plan |
+| `src/` | detection, dispatch, scoring, report sketches |
+| `data/` | synthetic boat owners and scene |
 
 ## Open items before submission
-- [ ] Recruit 5 real producers and 6 youth Rawis (consent for voice and photo)
-- [ ] Record first 10 stories
-- [ ] Print QR stickers for the demo
-- [ ] Fill measured results in `docs/hackathon-evidence.md`
+- [ ] Pull 3-5 real archived scenes and fill `docs/hackathon-evidence.md` results table
+- [ ] Recruit pilot boat owners (consent + WhatsApp opt-in)
+- [ ] Replace synthetic scene with real Sentinel-1 GRD
+- [ ] Record the demo video

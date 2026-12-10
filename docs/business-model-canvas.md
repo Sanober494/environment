@@ -1,18 +1,18 @@
-# Business Model Canvas: Rawi
+# Business Model Canvas: Sahil Sentinel
 
 | Block | Content |
 |---|---|
-| **Customer segments** | (1) Festival and regional visitors (domestic and international), the buyers. (2) Al Dhafra producers: farms, beekeepers, weavers, family kitchens (supply). (3) Young locals as Rawis (guides and storytellers). (4) Hotels, camps, tour operators and corporates who want authentic local gifts and experiences. (5) Event and tourism bodies who want visitor value to stay in the region. |
-| **Value propositions** | Visitors: provenance, a face and a story behind what they buy, a reason to return. Producers: repeat customers and direct relationships, no platform taking the relationship. Youth: paid role, skills, portfolio. Corporates: authentic gifting with verifiable local impact. Region: demand that continues after the season. |
-| **Channels** | QR stickers on products and at stops; Rawi guides in person; Liwa Festival booth; WhatsApp for reorders; hotel and camp partnerships; corporate gifting enquiries. |
-| **Customer relationships** | Personal (guide + maker). WhatsApp conversations owned by the producer. Seasonal drops and invitations. Passport loyalty (5 stamps, Season Box). |
-| **Revenue streams** | (1) Product sales: 10% platform fee. (2) Guided route fees paid per guest (Rawi earns). (3) Season Box subscription / seasonal drops. (4) Corporate gifting orders. (5) Sponsored stops (hotels, brands). 5% of sales to a youth fund. |
-| **Key resources** | Recorded maker stories (a growing, local-owned archive). Trained Rawi network. QR + audio infrastructure. Producer trust. Passport and ledger system. |
-| **Key activities** | Story recording and translation. Rawi training. Route design. Order and fulfilment coordination. Seasonal campaign planning. |
-| **Key partners** | Liwa Festival organisers and Al Dhafra tourism stakeholders. Local schools and colleges (Rawi recruitment). Abu Dhabi University (storytelling/research and measurement). Courier / local logistics. Hotels and camps. Payment provider. |
-| **Cost structure** | Rawi training and per-guest payments. Printing QR stickers and packaging. Audio hosting. Fulfilment and delivery. WhatsApp messaging. Payment fees. Light platform team. |
+| **Customer segments** | (1) Environmental regulators and marine reserve managers. (2) Port, shipping, oil and gas, and offshore operators who need early spill detection and evidence. (3) Coastal developers, resorts and marinas protecting their shoreline. (4) Insurers and ESG-reporting corporates. (5) Fishermen and boat owners (supply side, paid in credits). |
+| **Value propositions** | Regulators: earlier detection, verified alerts, fewer false alarms, a ready one-page report. Industry: independent coastline monitoring and defensible ESG evidence. Fishermen: a paid, respected role in protecting their livelihood. Public: cleaner beaches and mangroves. |
+| **Channels** | Direct B2B/B2G sales; hackathon demo days; partnerships through sponsors; WhatsApp for the community network; API and dashboard for clients. |
+| **Customer relationships** | Dedicated account for institutions (SLA on alert quality). Community managers per coastal town for boat owners. Monthly impact report. |
+| **Revenue streams** | (1) Annual monitoring subscription per coastal zone. (2) Per-verified-alert fee for industry. (3) ESG / impact reporting package. (4) Sponsored water-credit pool (CSR budgets). (5) Data licensing (anonymised, aggregated) to researchers. |
+| **Key resources** | Free Sentinel-1 (Copernicus) data. Detection and scoring pipeline. Registered verifier network. Alert-quality history (the moat: labelled real-world verifications). |
+| **Key activities** | Scene processing and detection. Verifier recruitment and training. Score calibration. Reporting to authorities. Partner management. |
+| **Key partners** | Environment Agency Abu Dhabi and local authorities (validation, escalation). Ma Hawa (water credits, Environment Award sponsor). Abu Dhabi University (remote-sensing validation). Fishing cooperatives. Telecom/WhatsApp provider. |
+| **Cost structure** | Cloud compute and storage (low, data is free). WhatsApp messaging fees. Water credits / rewards (largest variable cost, capped per alert). Community manager time. Legal and data-protection. |
 
-## Unit economics (assumptions to validate)
-- Example order AED 120: producer + Rawi AED 102 (85%), platform AED 12, youth fund AED 6.
-- Key metric: repeat orders per visitor, and income per producer versus a normal festival season.
-- Figures are working assumptions, not measured results.
+## Unit economics (assumptions to validate in pilot)
+- Target cost per verified alert: under AED 20 (compute + messaging + reward).
+- Verifier reward: set so a boat owner earns meaningful credit only for accurate reports.
+- All numbers above are targets, not measured results.

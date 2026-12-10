@@ -1,35 +1,34 @@
 # For UAE business leaders
 
 ## The pitch in three lines
-Hundreds of thousands of visitors come to Al Dhafra, and most of the value leaves with them. Rawi turns each purchase into a relationship between a visitor and a local family that lasts all year.
+Coastline damage is a cost that arrives late and lands on everyone nearby. Sahil Sentinel makes it visible within hours, verified by people on the water, at close to zero hardware cost.
 
 ## Why it matters to you
 | If you are... | You get |
 |---|---|
-| Hotel, camp or tour operator | Authentic local routes and gifts for guests; a story-led differentiator; a reason for longer stays |
-| Corporate / government gifting | Traceable, locally made gifts with a maker story and measurable community impact |
-| Retail or F&B brand | Sourcing access to Al Dhafra producers with a ready provenance layer |
-| Bank, telecom or payments company | A real use case for local digital payments, WhatsApp commerce and SME onboarding |
-| Event organiser / tourism body | Off-season engagement data and a way to extend festival value |
-| CSR / ESG team | Youth employment and SME income you can report, with named beneficiaries (with consent) |
+| Port, shipping or energy operator | Independent early warning, evidence trail, faster response, reduced liability exposure |
+| Hospitality / coastal developer | Protection of beaches and reputation; a visible sustainability story for guests |
+| Corporate with ESG targets | Local, measurable, community-linked environmental impact you can report |
+| Water or consumer brand | A credit programme that puts your product in the hands of coastal communities and ties it to protection of nature |
+| Insurer | Event data and verification history for risk models |
 
 ## Alignment (verify exact wording before citing in the submission)
-- Emiratisation and youth employment priorities.
-- Abu Dhabi's tourism, culture and heritage agenda, and SME support.
-- Preservation of intangible heritage: oral stories, crafts, farming knowledge.
+- UAE Net Zero 2050 and national sustainability agendas: local environmental monitoring and ESG reporting.
+- Abu Dhabi's coastal and marine protection priorities (mangroves, marine reserves).
+- Local economic participation: fishermen and boat operators become paid contributors.
 
 ## Ways to partner
-1. **Stop sponsor:** brand a route stop and its story.
-2. **Gifting partner:** commit to a corporate gifting volume of Season Boxes.
-3. **Logistics / payments partner:** provide delivery and payment rails at pilot rates.
-4. **Youth fund partner:** match the 5% youth fund for Rawi training.
+1. **Zone sponsor:** fund monitoring of one stretch of coastline for a year.
+2. **Credit sponsor:** supply the water or goods used as verifier rewards.
+3. **Data partner:** provide vessel, weather or sensor data to improve scoring.
+4. **Pilot host:** let us run the first 10-boat network from your marina or port.
 
 ## Pilot offer
-- 6 weeks around the festival period, 5 producers, 6 Rawis.
-- You receive: stamp, scan and order data (aggregated), producer income report, story assets for your own channels (with consent).
-- Success criteria agreed up front.
+- 8 weeks, one coastal zone, 10-20 verifiers.
+- You receive: weekly alert log, response-time and precision stats, one end-of-pilot impact report.
+- Success criteria agreed up front (detection time, precision, cost per alert).
 
 ## Risks we name openly
-- Fulfilment after the visit: begin with small SKUs and one courier partner.
-- Fairness among producers: rotate featured stops and publish the split.
-- Consent: every voice, face and story is recorded with written permission; makers can withdraw.
+- Radar look-alikes (low wind, algae, natural films): handled by human verification and wind gating.
+- Safety of verifiers: the bot only asks "if safe", never sends anyone toward a hazard.
+- Data privacy: opt-in only, location shared only for the report.

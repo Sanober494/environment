@@ -1,20 +1,24 @@
-"""Sketch: one visitor, five stops, one reorder. Run: python src/demo.py"""
-import json, os, sys
+"""End-to-end sketch on a synthetic scene. Run: python src/demo.py"""
+import os, sys
 sys.path.insert(0, os.path.dirname(__file__))
-from passport import Passport
-from ledger import split
-from qr_payload import product_qr, stop_qr
+from detect_slicks import find_dark_patches, pixel_to_latlon
+from dispatch import nearest_owners, draft_message, send_whatsapp
+from score import score
+from report import build_report
 
-producers = json.load(open("data/producers.json"))
-visitor = Passport("visitor-001")
+# 30x30 sea at -15 dB with a dark 4x5 patch at about row 10, col 12
+scene = [[-15.0] * 30 for _ in range(30)]
+for r in range(10, 14):
+    for c in range(12, 17):
+        scene[r][c] = -26.0
 
-for p in producers:
-    n = visitor.scan(p["stop"])
-    print(f"Scanned {stop_qr(p['stop'])} -> stamps: {n}")
-print("Season Box unlocked:", visitor.unlocked)
-print("Sample product QR:", product_qr(producers[0]))
-
-# 30 days later: reorder via WhatsApp
-order = producers[1]
-print(f"\nWhatsApp reorder: {order['product']} AED {order['price_aed']}")
-print("Split:", split(order["price_aed"]))
+for patch in find_dark_patches(scene):
+    point = pixel_to_latlon(patch["row"], patch["col"])
+    print(f"Candidate slick at {point}, {patch['pixels']} px")
+    for owner in nearest_owners(point):
+        send_whatsapp(owner, draft_message(owner, point))
+    # pretend two owners replied "1" with photos, one replied "2"
+    conf = score(patch, wind_ms=5.0, confirmations=2, denials=1)
+    print("Confidence:", conf)
+    if conf == "High":
+        print(build_report(point, patch, conf))
