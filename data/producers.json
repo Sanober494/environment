@@ -1,0 +1,7 @@
+[
+  {"id": "p1", "name": "Date farm (sample)", "product": "Khalas dates 1kg", "price_aed": 60, "stop": "s1"},
+  {"id": "p2", "name": "Honey keeper (sample)", "product": "Sidr honey 500g", "price_aed": 120, "stop": "s2"},
+  {"id": "p3", "name": "Sadu weaver (sample)", "product": "Sadu coaster set", "price_aed": 80, "stop": "s3"},
+  {"id": "p4", "name": "Family kitchen (sample)", "product": "Spice blend", "price_aed": 35, "stop": "s4"},
+  {"id": "p5", "name": "Oasis grove (sample)", "product": "Date syrup", "price_aed": 45, "stop": "s5"}
+]
